@@ -29,11 +29,11 @@ export LABEL_NAME="jfrog-waiver-policy-9"
 
 | Script | Description | Documentation |
 |--------|-------------|---------------|
-| [`list-waivers.sh`](list-waivers.sh) | List Curation waiver requests (pending, approved, rejected) | [docs/list-waivers.md](docs/list-waivers.md) · [flow](docs/list-waivers-flow.md) |
-| [`decide-waiver-requests.sh`](decide-waiver-requests.sh) | Approve or reject waiver requests from a CSV (`id,status`) | [docs/decide-waiver-requests.md](docs/decide-waiver-requests.md) · [flow](docs/approve-reject-waivers-flow.md) |
-| [`add-label-packages.sh`](add-label-packages.sh) | Create a catalog label (if needed) and assign package versions | [docs/add-label-packages.md](docs/add-label-packages.md) · [flow](docs/add-label-packages-flow.md) |
-| [`list-label-packages.sh`](list-label-packages.sh) | List packages currently assigned to a label | [docs/list-label-packages.md](docs/list-label-packages.md) · [flow](docs/list-label-packages-flow.md) |
-| [`remove-label-packages.sh`](remove-label-packages.sh) | Remove package versions from a label | [docs/remove-label-packages.md](docs/remove-label-packages.md) · [flow](docs/remove-label-packages-flow.md) |
+| [`list-waivers.sh`](list-waivers.sh) | List Curation waiver requests (pending, approved, rejected) | [docs/list-waivers.md](docs/list-waivers.md) |
+| [`decide-waiver-requests.sh`](decide-waiver-requests.sh) | Approve or reject waiver requests from a CSV (`id,status`) | [docs/decide-waiver-requests.md](docs/decide-waiver-requests.md) |
+| [`add-label-packages.sh`](add-label-packages.sh) | Create a catalog label (if needed) and assign package versions | [docs/add-label-packages.md](docs/add-label-packages.md) |
+| [`list-label-packages.sh`](list-label-packages.sh) | List packages currently assigned to a label | [docs/list-label-packages.md](docs/list-label-packages.md) |
+| [`remove-label-packages.sh`](remove-label-packages.sh) | Remove package versions from a label | [docs/remove-label-packages.md](docs/remove-label-packages.md)  |
 
 See [docs/flows.md](docs/flows.md) for an overview of all flows and the end-to-end waiver → label workflow.
 
