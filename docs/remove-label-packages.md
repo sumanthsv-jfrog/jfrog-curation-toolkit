@@ -2,6 +2,8 @@
 
 Removes package versions from a **JFrog Catalog custom label**. Only entries that are **currently assigned** to the label are removed; others are skipped with a message.
 
+Approved waivers are enforced via catalog labels — removing a package from the waiver label **revokes** that waiver and the package is subject to curation policy again.
+
 ## Usage
 
 ```bash

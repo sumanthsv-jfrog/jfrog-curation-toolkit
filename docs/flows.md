@@ -20,7 +20,7 @@ flowchart LR
 | Approve / reject waivers | `list-waivers.sh` → `decide-waiver-requests.sh` | [approve-reject-waivers-flow.md](approve-reject-waivers-flow.md) |
 | Add packages to label | `list-waivers.sh` → `add-label-packages.sh` → `list-label-packages.sh` | [add-label-packages-flow.md](add-label-packages-flow.md) |
 | List label packages | `list-label-packages.sh` | [list-label-packages-flow.md](list-label-packages-flow.md) |
-| Remove packages from label | `list-label-packages.sh` → `remove-label-packages.sh` → `list-label-packages.sh` | [remove-label-packages-flow.md](remove-label-packages-flow.md) |
+| Remove packages from label / revoke waiver | `list-label-packages.sh` → `remove-label-packages.sh` → `list-label-packages.sh` | [remove-label-packages-flow.md](remove-label-packages-flow.md) |
 
 ## Script reference
 

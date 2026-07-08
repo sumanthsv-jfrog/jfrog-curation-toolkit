@@ -1,6 +1,6 @@
-# JFrog Curation Scripts
+# JFrog Curation Toolkit
 
-Bash scripts for **JFrog Curation waiver requests** and **JFrog Catalog custom labels**.
+End-to-end toolkit for the **JFrog Curation process** — list and decide on waiver requests, manage catalog labels, and revoke waivers.
 
 ## Prerequisites
 
@@ -27,13 +27,13 @@ export LABEL_NAME="jfrog-waiver-policy-9"
 
 ## Scripts
 
-| Script | Description | Documentation |
-|--------|-------------|---------------|
-| [`list-waivers.sh`](list-waivers.sh) | List Curation waiver requests (pending, approved, rejected) | [docs/list-waivers.md](docs/list-waivers.md) |
-| [`decide-waiver-requests.sh`](decide-waiver-requests.sh) | Approve or reject waiver requests from a CSV (`id,status`) | [docs/decide-waiver-requests.md](docs/decide-waiver-requests.md) |
-| [`add-label-packages.sh`](add-label-packages.sh) | Create a catalog label (if needed) and assign package versions | [docs/add-label-packages.md](docs/add-label-packages.md) |
-| [`list-label-packages.sh`](list-label-packages.sh) | List packages currently assigned to a label | [docs/list-label-packages.md](docs/list-label-packages.md) |
-| [`remove-label-packages.sh`](remove-label-packages.sh) | Remove package versions from a label | [docs/remove-label-packages.md](docs/remove-label-packages.md)  |
+| Script | When to use | Description | Documentation |
+|--------|-------------|-------------|---------------|
+| [`list-waivers.sh`](list-waivers.sh) | Review pending/approved/rejected waiver requests; export waiver IDs or package lists | List Curation waiver requests (pending, approved, rejected) | [docs/list-waivers.md](docs/list-waivers.md) · [flow](docs/list-waivers-flow.md) |
+| [`decide-waiver-requests.sh`](decide-waiver-requests.sh) | Bulk approve or reject pending waivers from a CSV of IDs | Approve or reject waiver requests from a CSV (`id,status`) | [docs/decide-waiver-requests.md](docs/decide-waiver-requests.md) · [flow](docs/approve-reject-waivers-flow.md) |
+| [`add-label-packages.sh`](add-label-packages.sh) | Assign packages to a catalog label so they can be included in policy conditions | Create a catalog label (if needed) and assign package versions | [docs/add-label-packages.md](docs/add-label-packages.md) · [flow](docs/add-label-packages-flow.md) |
+| [`list-label-packages.sh`](list-label-packages.sh) | Audit what is currently on a label before adding or removing packages | List packages currently assigned to a label | [docs/list-label-packages.md](docs/list-label-packages.md) · [flow](docs/list-label-packages-flow.md) |
+| [`remove-label-packages.sh`](remove-label-packages.sh) | Revoke an approved waiver by removing its package from the catalog label; also clean up expired or no-longer-needed entries | Remove package versions from a label | [docs/remove-label-packages.md](docs/remove-label-packages.md) · [flow](docs/remove-label-packages-flow.md) |
 
 See [docs/flows.md](docs/flows.md) for an overview of all flows and the end-to-end waiver → label workflow.
 
